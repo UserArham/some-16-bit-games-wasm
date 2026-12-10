@@ -64,8 +64,11 @@
   }
   function drawPlayer(x,y){
     const px=Math.round(x-camera),py=Math.round(y);
-    ctx.save();if(facing<0){ctx.translate(px+PLAYER_W,0);ctx.scale(-1,1);ctx.drawImage(art.player,0,py-1,PLAYER_W,PLAYER_H+3);}
-    else ctx.drawImage(art.player,px,py-1,PLAYER_W,PLAYER_H+3);ctx.restore();
+    const spriteW=42,spriteH=56,spriteX=px-6,spriteY=py-18;
+    ctx.save();
+    if(facing<0){ctx.translate(px+PLAYER_W/2,0);ctx.scale(-1,1);ctx.drawImage(art.player,-spriteW/2,spriteY,spriteW,spriteH);}
+    else ctx.drawImage(art.player,spriteX,spriteY,spriteW,spriteH);
+    ctx.restore();
   }
   function drawCoin(c){
     const bob=Math.sin(elapsed*5+c.x*.03)*4,x=c.x-camera,y=c.y+bob;
