@@ -1,44 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 40" shape-rendering="crispEdges">
-  <!-- Ground shadow -->
-  <ellipse cx="16" cy="38" rx="11" ry="1.5" fill="#18334a" opacity=".22"/>
+  <!-- soft pixel shadow -->
+  <ellipse cx="16" cy="38" rx="11" ry="1.5" fill="#17243d" opacity=".25"/>
 
-  <!-- Boots -->
-  <path d="M7 33h7v4H5v-2h2zM19 33h7v2h2v2H17v-3h2z" fill="#18283d"/>
-  <path d="M6 36h8v1H5v-1zM18 36h10v1H17v-1z" fill="#31445b"/>
+  <!-- boots -->
+  <path d="M7 33h7v3h2v2H5v-2h2zM19 33h7v3h2v2H17v-2h2z" fill="#20243d"/>
+  <path d="M6 36h8v1H6zM18 36h10v1H18z" fill="#526080"/>
+  <path d="M8 34h4v1H8zM20 34h4v1h-4z" fill="#a6b4d1"/>
 
-  <!-- Legs -->
-  <path d="M8 26h7v8H8zM18 26h7v8h-7z" fill="#29415e"/>
-  <path d="M8 27h2v6H8zM18 27h2v6h-2z" fill="#3c5876"/>
+  <!-- legs and shorts -->
+  <path d="M9 27h6v7H9zM18 27h6v7h-6z" fill="#34496d"/>
+  <path d="M10 28h2v5h-2zM19 28h2v5h-2z" fill="#536b91"/>
+  <path d="M8 25h16v5H8z" fill="#273754"/>
+  <path d="M14 26h4v4h-4z" fill="#d5a5cb"/>
 
-  <!-- Jacket silhouette and sleeves -->
-  <path d="M10 15h12l4 3v10H6V18z" fill="#b83f3d"/>
-  <path d="M10 15h12v3H10z" fill="#ff9a72"/>
-  <path d="M7 18h5v9H6v-7zM22 18h4l2 7h-5z" fill="#e65c4f"/>
-  <path d="M7 24h4v4H6v-3zM23 24h5v4h-5z" fill="#f2c49a"/>
-  <path d="M14 18h3v10h-3z" fill="#8f3438"/>
-  <path d="M12 20h2v2h-2zM18 20h2v2h-2z" fill="#ffd0a1"/>
+  <!-- jacket silhouette -->
+  <path d="M10 15h12l4 4v9H6v-9z" fill="#a83e5c"/>
+  <path d="M10 15h12v3H10z" fill="#f08b9b"/>
+  <path d="M7 19h5v8H6v-5zM22 19h4l2 6h-5z" fill="#d95772"/>
+  <path d="M7 25h4v3H6v-2zM23 25h5v3h-5z" fill="#f2c4ae"/>
+  <path d="M14 18h4v10h-4z" fill="#713650"/>
+  <path d="M15 19h2v8h-2z" fill="#ffd5c4"/>
+  <path d="M10 20h3v2h-3zM19 20h3v2h-3z" fill="#ffb3b5"/>
+  <path d="M11 16h3v2h-3zM18 16h3v2h-3z" fill="#ffe1d1"/>
 
-  <!-- Neck -->
-  <path d="M13 12h6v5h-6z" fill="#d99670"/>
+  <!-- neck -->
+  <path d="M13 12h6v5h-6z" fill="#e9ad98"/>
+  <path d="M13 14h6v2h-6z" fill="#cf897f"/>
 
-  <!-- Head -->
-  <path d="M10 5h12v10H9V8z" fill="#f2c49a"/>
-  <path d="M9 7h2v7H9zM21 7h2v7h-2z" fill="#d99670"/>
-  <path d="M11 5h10v2H11z" fill="#f7d2aa"/>
+  <!-- face -->
+  <path d="M10 6h12v10H10z" fill="#f6cbb4"/>
+  <path d="M9 8h2v7H9zM21 8h2v7h-2z" fill="#e5a995"/>
+  <path d="M11 7h10v2H11z" fill="#ffe0c9"/>
 
-  <!-- Hair: swept fringe and back -->
-  <path d="M8 8V4h3V2h11v2h3v8h-3V9h-3V7h-3v2h-5v3H8z" fill="#49342f"/>
-  <path d="M11 4h10v2H11zM9 7h3v2H9z" fill="#68463a"/>
-  <path d="M20 6h3v3h-3z" fill="#342723"/>
+  <!-- anime hair base and back locks -->
+  <path d="M8 9V5h3V3h3V2h8v2h3v4h2v8h-3v-3h-2v-3h-3v2h-3v-2h-3v4h-3v3H8v-5H7V9z" fill="#292743"/>
+  <path d="M10 5h3V3h8v2h3v3h-4V7h-4v2h-3v3h-3z" fill="#51466e"/>
+  <path d="M11 4h3V3h5v2h-5v2h-3z" fill="#8875ad"/>
+  <path d="M22 5h2v3h-2zM8 9h2v4H8z" fill="#171d35"/>
+  <path d="M24 10h2v6h-2zM9 14h2v3H9z" fill="#373451"/>
 
-  <!-- Face, looking right -->
-  <path d="M19 10h2v2h-2z" fill="#fff8e9"/>
-  <path d="M20 10h1v2h-1z" fill="#24384e"/>
-  <path d="M22 13h2v1h-2z" fill="#bd745c"/>
-  <path d="M17 14h4v1h-4z" fill="#b96d58"/>
+  <!-- fringe, layered anime bangs -->
+  <path d="M9 8h4v3h-2v3H9zM13 6h4v4h-2v3h-2zM17 7h4v3h-2v3h-2zM21 8h3v5h-2v-2h-1z" fill="#393454"/>
+  <path d="M12 7h2v3h-2zM17 6h2v3h-2zM21 8h2v2h-2z" fill="#9a83bd"/>
+  <path d="M9 7h3v2H9zM23 7h2v3h-2z" fill="#171d35"/>
 
-  <!-- Jacket collar and trim -->
-  <path d="M12 16h3v2h-3zM18 16h3v2h-3z" fill="#ffd0a1"/>
-  <path d="M15 19h2v8h-2z" fill="#ffb17e"/>
-  <path d="M9 28h5v1H9zM18 28h6v1h-6z" fill="#18283d"/>
+  <!-- large expressive anime eyes -->
+  <path d="M11 10h4v4h-4zM18 10h4v4h-4z" fill="#fff9ee"/>
+  <path d="M12 10h2v4h-2zM19 10h2v4h-2z" fill="#48aeb2"/>
+  <path d="M12 11h2v2h-2zM19 11h2v2h-2z" fill="#203c58"/>
+  <path d="M13 10h1v1h-1zM20 10h1v1h-1z" fill="#fff"/>
+  <path d="M10 9h5v1h-5zM18 9h5v1h-5z" fill="#292743"/>
+  <path d="M10 14h5v1h-5zM18 14h5v1h-5z" fill="#d98f88"/>
+
+  <!-- tiny nose, blush, confident smile -->
+  <path d="M16 13h1v1h-1z" fill="#d58d83"/>
+  <path d="M10 14h2v1h-2zM21 14h2v1h-2z" fill="#ef9c9b" opacity=".8"/>
+  <path d="M15 15h3v1h-3z" fill="#a85d67"/>
+  <path d="M15 15h2v1h-2z" fill="#fff0df"/>
+
+  <!-- scarf and signature gold clasp -->
+  <path d="M12 16h8v2h-8z" fill="#f5bd65"/>
+  <path d="M14 17h4v2h-4z" fill="#ffe3a0"/>
+  <path d="M16 17h1v1h-1z" fill="#9a573f"/>
 </svg>
