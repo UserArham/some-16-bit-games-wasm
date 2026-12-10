@@ -1,17 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 128" shape-rendering="crispEdges">
-  <ellipse cx="48" cy="119" rx="29" ry="6" fill="#18334a" opacity=".22"/>
-  <path d="M22 82h21v34H22zM54 82h21v34H54z" fill="#29425e"/>
-  <path d="M18 109h27v10H18zM51 109h27v10H51z" fill="#172c45"/>
-  <path d="M25 50h48v42H25z" fill="#e65c4f"/>
-  <path d="M25 50h48v8H25z" fill="#ff8a68"/>
-  <path d="M17 56h12v28H17zM69 56h12v28H69z" fill="#f06c58"/>
-  <path d="M30 13h39v42H30z" fill="#f2c49a"/>
-  <path d="M25 17h48v15H25zM30 7h37v10H30zM21 22h10v13H21z" fill="#49342f"/>
-  <path d="M59 32h9v10h-9z" fill="#49342f"/>
-  <path d="M56 31h7v8h-7z" fill="#fff"/>
-  <path d="M59 33h3v4h-3z" fill="#24384e"/>
-  <path d="M36 47h20v4H36z" fill="#d88f75"/>
-  <path d="M14 60h8v22h-8zM74 60h8v22h-8z" fill="#f2c49a"/>
-  <path d="M25 92h20v8H25zM51 92h22v8H51z" fill="#c84743"/>
-  <path d="M22 118h24v5H22zM51 118h27v5H51z" fill="#15273c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 40" shape-rendering="crispEdges">
+  <!-- Ground shadow -->
+  <ellipse cx="16" cy="38" rx="11" ry="1.5" fill="#18334a" opacity=".22"/>
+
+  <!-- Boots -->
+  <path d="M7 33h7v4H5v-2h2zM19 33h7v2h2v2H17v-3h2z" fill="#18283d"/>
+  <path d="M6 36h8v1H5v-1zM18 36h10v1H17v-1z" fill="#31445b"/>
+
+  <!-- Legs -->
+  <path d="M8 26h7v8H8zM18 26h7v8h-7z" fill="#29415e"/>
+  <path d="M8 27h2v6H8zM18 27h2v6h-2z" fill="#3c5876"/>
+
+  <!-- Jacket silhouette and sleeves -->
+  <path d="M10 15h12l4 3v10H6V18z" fill="#b83f3d"/>
+  <path d="M10 15h12v3H10z" fill="#ff9a72"/>
+  <path d="M7 18h5v9H6v-7zM22 18h4l2 7h-5z" fill="#e65c4f"/>
+  <path d="M7 24h4v4H6v-3zM23 24h5v4h-5z" fill="#f2c49a"/>
+  <path d="M14 18h3v10h-3z" fill="#8f3438"/>
+  <path d="M12 20h2v2h-2zM18 20h2v2h-2z" fill="#ffd0a1"/>
+
+  <!-- Neck -->
+  <path d="M13 12h6v5h-6z" fill="#d99670"/>
+
+  <!-- Head -->
+  <path d="M10 5h12v10H9V8z" fill="#f2c49a"/>
+  <path d="M9 7h2v7H9zM21 7h2v7h-2z" fill="#d99670"/>
+  <path d="M11 5h10v2H11z" fill="#f7d2aa"/>
+
+  <!-- Hair: swept fringe and back -->
+  <path d="M8 8V4h3V2h11v2h3v8h-3V9h-3V7h-3v2h-5v3H8z" fill="#49342f"/>
+  <path d="M11 4h10v2H11zM9 7h3v2H9z" fill="#68463a"/>
+  <path d="M20 6h3v3h-3z" fill="#342723"/>
+
+  <!-- Face, looking right -->
+  <path d="M19 10h2v2h-2z" fill="#fff8e9"/>
+  <path d="M20 10h1v2h-1z" fill="#24384e"/>
+  <path d="M22 13h2v1h-2z" fill="#bd745c"/>
+  <path d="M17 14h4v1h-4z" fill="#b96d58"/>
+
+  <!-- Jacket collar and trim -->
+  <path d="M12 16h3v2h-3zM18 16h3v2h-3z" fill="#ffd0a1"/>
+  <path d="M15 19h2v8h-2z" fill="#ffb17e"/>
+  <path d="M9 28h5v1H9zM18 28h6v1h-6z" fill="#18283d"/>
 </svg>
