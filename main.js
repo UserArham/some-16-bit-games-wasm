@@ -101,13 +101,22 @@
   async function boot(){
     try{
       await loadArt();
-      if(typeof WabtModule!=="function")throw new Error("The WAT compiler did not load. Check your connection and refresh.");
-      const wabt=await WabtModule(),response=await fetch("src/game.wat");
-      if(!response.ok)throw new Error("Could not load src/game.wat ("+response.status+").");
-      const parsed=wabt.parseWat("game.wat",await response.text(),{});
-      const binary=parsed.toBinary({log:false,write_debug_names:true});
-      const result=await WebAssembly.instantiate(binary.buffer,{});api=result.instance.exports;
-      status.textContent="SVG art loaded · WebAssembly ready · WAT compiled in browser";
+      let result;
+      try{
+        const wasmResponse=await fetch("src/game.wasm");
+        if(!wasmResponse.ok)throw new Error("Precompiled WASM unavailable ("+wasmResponse.status+").");
+        result=await WebAssembly.instantiate(await wasmResponse.arrayBuffer(),{});
+        status.textContent="SVG art loaded · precompiled WebAssembly loaded";
+      }catch(wasmError){
+        if(typeof WabtModule!=="function")throw new Error("Could not load src/game.wasm and the WAT fallback compiler is unavailable: "+wasmError.message);
+        const wabt=await WabtModule(),watResponse=await fetch("src/game.wat");
+        if(!watResponse.ok)throw new Error("Could not load src/game.wat ("+watResponse.status+").");
+        const parsed=wabt.parseWat("game.wat",await watResponse.text(),{});
+        const binary=parsed.toBinary({log:false,write_debug_names:true});
+        result=await WebAssembly.instantiate(binary.buffer,{});
+        status.textContent="SVG art loaded · WAT fallback compiled in browser";
+      }
+      api=result.instance.exports;
       resetGame();render(api.get_x(),api.get_y());
       setOverlay("Welcome to Greenlight Valley","Explore the valley, grab every coin, and find the finish flag.","Start adventure");
     }catch(error){
