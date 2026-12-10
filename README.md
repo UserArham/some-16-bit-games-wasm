@@ -1,12 +1,12 @@
 # WebPlatformer
 
-A 16-bit-inspired browser platformer with a physics core written in **WebAssembly Text Format (WAT)**.
+A 16-bit-inspired browser platformer with a physics core written in **WebAssembly Text Format (WAT)** and original, hand-coded SVG artwork.
 
 ## Play
 
-Serve the repository root with any static HTTP server and open `index.html`. The game fetches `src/game.wat`, compiles it in the browser with WABT, and instantiates the resulting WebAssembly module. A local web server is required because browsers generally block `fetch()` from `file://` pages.
+Serve the repository root with any static HTTP server and open `index.html`. The game loads its SVG art from `assets/`, fetches `src/game.wat`, compiles it in the browser with WABT, and instantiates the resulting WebAssembly module.
 
-No Node.js build step is required.
+No Node.js build step is required. A local web server is required because browsers generally block `fetch()` from `file://` pages.
 
 ## Controls
 
@@ -17,10 +17,22 @@ No Node.js build step is required.
 | Jump | Space / W / ↑ |
 | Start / restart | Enter or the on-screen button |
 
+## Artwork
+
+All game visuals are hand-authored SVG files in `assets/`:
+
+- `player.svg` — pixel-style adventurer.
+- `coin.svg` — animated collectible coin.
+- `tiles.svg` — repeating grass-and-soil platform tile.
+- `background.svg` — layered valley scenery, clouds, and sun.
+- `flag.svg` — level finish marker.
+
+The SVGs are loaded as images and rendered to the game canvas. No generated images, external sprite packs, or placeholder rectangles are used for the main game characters and objects.
+
 ## Architecture
 
 - `src/game.wat` — player movement, acceleration, friction, gravity, jumping, and physics state.
-- `main.js` — loads WAT, initializes WebAssembly, handles input, platform landing, coins, camera, and the game loop.
+- `main.js` — SVG asset loading, WAT compilation, input, platform landing, collectibles, camera, and game loop.
 - `index.html` — game shell and WABT browser compiler.
 - `style.css` — responsive interface and game presentation.
 
